@@ -24,7 +24,7 @@ It does this at the start of every session and again after every change it build
 ## Install
 
 ```bash
-git clone https://github.com/kiminova/ios-live-preview ~/.claude/skills/ios-live-preview
+git clone https://github.com/kiminova/claude-ios-preview ~/.claude/skills/claude-ios-preview
 ```
 
 That's it. Claude Code picks the skill up in your next session. To set it up for one project only, clone it into that project's `.claude/skills/` folder instead.
@@ -53,9 +53,9 @@ If an agent runs the app through Xcode's own tools (Xcode's MCP server), it chec
 From then on it runs by itself. You can also run it yourself:
 
 ```bash
-~/.claude/skills/ios-live-preview/scripts/refresh.sh             # everything
-~/.claude/skills/ios-live-preview/scripts/refresh.sh --no-phone  # the simulators only
-~/.claude/skills/ios-live-preview/scripts/refresh.sh --no-build  # reinstall the last build
+~/.claude/skills/claude-ios-preview/scripts/refresh.sh             # everything
+~/.claude/skills/claude-ios-preview/scripts/refresh.sh --no-phone  # the simulators only
+~/.claude/skills/claude-ios-preview/scripts/refresh.sh --no-build  # reinstall the last build
 ```
 
 ## Your iPhone

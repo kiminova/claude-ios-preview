@@ -1,5 +1,5 @@
 #!/bin/zsh
-# ios-live-preview: puts the latest build of an iOS app in front of you, in three places at once:
+# claude-ios-preview: puts the latest build of an iOS app in front of you, in three places at once:
 #
 #   <Name> Light   a simulator in light mode
 #   <Name> Dark    a simulator in dark mode
@@ -48,7 +48,7 @@ done
 container=()
 [[ -n "$WORKSPACE" ]] && container=(-workspace "$WORKSPACE")
 [[ -n "$PROJECT" ]] && container=(-project "$PROJECT")
-derived="$HOME/Library/Developer/Xcode/DerivedData/ios-live-preview-$(echo "$PWD" | shasum | cut -c1-8)"
+derived="$HOME/Library/Developer/Xcode/DerivedData/claude-ios-preview-$(echo "$PWD" | shasum | cut -c1-8)"
 
 # A setting of a scheme's built product, for a platform ("iOS Simulator" or "iOS").
 setting() {
