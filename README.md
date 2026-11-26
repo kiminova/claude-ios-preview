@@ -14,7 +14,7 @@ It does this at the start of every session and again after every change it build
 ## What you get
 
 - **Always the latest build:** the agent rebuilds and reinstalls after every change, and tells you which commit the devices run.
-- **Light and dark at once:** two named simulators, `<Name> Light` and `<Name> Dark`, created the first time and reused after that. The agent is told not to clutter your Mac with others.
+- **Light and dark at once:** two named simulators, `<Name> Light` and `<Name> Dark`, created the first time and reused after that. They are yours to look at: the agent tests on other simulators of its own, from the terminal, and shuts them down when it's done, so they never take a place in your simulator panel.
 - **Your phone too:** the app, then its App Clip (in that order, because installing an app removes its Clip), on the first iPhone paired with your Mac. If the phone can't be reached, you get a one-line note instead of a failed session, and the simulators are updated anyway.
 - **Made-up data, if you want it:** launch arguments of your choice, for example to run against a demo or fixture mode so nothing reaches a server.
 - **Shared with the team in one file:** a small `.ios-preview` in your project names the scheme. Commit it and everyone's agent sets up the same thing.
@@ -43,6 +43,8 @@ LAUNCH_ARGS=(-demo YES)       # optional: how the app is launched in the simulat
 Optional too: `WORKSPACE` or `PROJECT` when the folder has several, `DEVICE_TYPE` for another simulator than the newest iPhone Pro, and `PHONE` (a udid) when more than one iPhone is paired.
 
 In Xcode, set the run destination (the device menu in the toolbar) to **MyApp Light** for each scheme you run. Xcode remembers one per scheme, and otherwise its Run button boots a third simulator.
+
+Claude Code's simulator panel shows one device per session: put Light and Dark side by side there once, from the panel's device menu. The agent leaves the panel alone after that.
 
 Each refresh shuts down any other booted simulator, because one left running can take a place in a simulator panel when it reconnects, for instance after the Mac's display has slept. Another project's live preview is left alone: a pair named "<Other> Light" and "<Other> Dark", even one of them running alone. Anything else, an iPad or an older iOS you started yourself included, is shut down (never deleted).
 
